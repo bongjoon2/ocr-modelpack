@@ -37,3 +37,15 @@ ocr_models/
 ## 유지보수
 
 이 저장소는 현재도 유지보수 중입니다. 모델 교체나 사전 업데이트가 있으면 릴리스로 공지합니다.
+
+## 검증 도구
+
+모델 파일과 사전이 서로 맞는지 확인할 수 있습니다.
+
+```
+pip install onnx onnxruntime numpy
+python tools/verify_modelpack.py ocr_models
+```
+
+파일 존재 여부, 사전 중복·빈 줄, ONNX 그래프 유효성, 출력 클래스 수와 사전의 정합,
+더미 추론 실행까지 검사하고 `RESULT: PASS` 여부를 알려줍니다.
