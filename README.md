@@ -49,3 +49,15 @@ python tools/verify_modelpack.py ocr_models
 
 파일 존재 여부, 사전 중복·빈 줄, ONNX 그래프 유효성, 출력 클래스 수와 사전의 정합,
 더미 추론 실행까지 검사하고 `RESULT: PASS` 여부를 알려줍니다.
+
+## 평가
+
+SROIE 기준 필드 추출 평가 하네스와 실측 결과는 [docs/evaluation.md](docs/evaluation.md)를
+참조하세요.
+
+```bash
+python tools/evaluate_sroie.py predictions.jsonl /path/to/sroie/key
+```
+
+측정 결과(v5.46, 개발 세트 000–499): 회사명 90.0% · 날짜 83.8% · 합계 75.6%,
+필드 평균 정확도 83.1%, 리뷰율 18.1%.
