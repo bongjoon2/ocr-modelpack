@@ -15,6 +15,24 @@ no document is sent to a server.
 2. 압축 해제
 3. `ocr_models` 폴더를 실행 파일(`FileConverter.exe`)과 같은 폴더에 넣기
 
+압축 파일 안에서는 `ocr_models`가 상위 폴더 아래에 들어 있습니다. 아래 설치
+도구를 쓰면 모델 파일 2개만 골라 원하는 폴더의 `ocr_models/`에 넣어 줍니다
+(표준 라이브러리만 사용, 네트워크 접속 없음).
+
+```
+python tools/install_modelpack.py ocr_.zip --target <실행 파일이 있는 폴더>
+```
+
+- `--dry-run`: 실제로 쓰지 않고 쓸 위치만 확인
+- `--force`: 이미 설치된 `ocr_models/`를 교체 (없으면 기존 설치를 건드리지 않음)
+- `--expected-sha256 <값>`: 다운로드 파일의 SHA-256이 다르면 추출 전에 중단
+
+v1.0 자산(`ocr_.zip`, 22,355,380바이트)의 SHA-256:
+
+```
+992948a5d3cbf48cc1724a02347727bee559e21254aba24dcc0112e537bbb07f
+```
+
 ```
 FileConverter.exe
 ocr_models/
