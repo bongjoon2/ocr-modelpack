@@ -79,3 +79,13 @@ python tools/evaluate_sroie.py predictions.jsonl /path/to/sroie/key
 
 측정 결과(v5.46, 개발 세트 000–499): 회사명 90.0% · 날짜 83.8% · 합계 75.6%,
 필드 평균 정확도 83.1%, 리뷰율 18.1%.
+
+## 도구 테스트
+
+`tools/`의 공개 도구(설치·검증·SROIE 평가) 회귀 테스트는 표준 라이브러리만으로
+실행됩니다. 합성 아카이브·폴더를 임시 디렉터리에 만들어 검사하므로 실제 모델
+파일은 필요하지 않습니다.
+
+```bash
+python -m unittest discover -s tests -v
+```
