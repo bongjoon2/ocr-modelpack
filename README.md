@@ -1,5 +1,7 @@
 # OCR 모델팩 (Korean OCR Model Pack)
 
+한국어 · [English](README.en.md)
+
 파일변환스튜디오용 한국어 OCR 모델입니다.
 
 Korean OCR model pack for File Converter Studio. The models run fully on-device —
