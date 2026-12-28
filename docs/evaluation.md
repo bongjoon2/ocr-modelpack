@@ -1,5 +1,7 @@
 # SROIE 평가 (Evaluation)
 
+한국어 · [English](evaluation.en.md)
+
 이 저장소에 포함된 평가 하네스(`tools/evaluate_sroie.py`)로 측정한 결과입니다.
 하네스는 예측 파일과 SROIE 정답(key) 파일을 받아 필드별 정확도·리뷰율·
 무음 오류율을 계산합니다. 채점 규칙(회사명·날짜·합계 판정 기준)은 하네스
